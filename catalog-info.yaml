@@ -1,0 +1,30 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-december-9-9-52pm
+  description: "test diciembre 9:52pm"
+  annotations:
+    github.com/project-slug: unir-idp-tfm/svc-test-december-9-9-52pm
+    backstage.io/source-location: url:https://github.com/unir-idp-tfm/svc-test-december-9-9-52pm
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: test-december-9-9-52pm
+    backstage.io/kubernetes-namespace: svc-test-december-9-9-52pm
+    argocd/app-name: test-december-9-9-52pm
+  tags:
+    - nextjs
+    - typescript
+    - web
+  links:
+    - url: https://test-december-9-9-52pm.idp-tfm.duckdns.org
+      title: Aplicación desplegada
+      icon: web
+    - url: https://github.com/unir-idp-tfm/svc-test-december-9-9-52pm/actions
+      title: Integración continua
+      icon: github
+    - url: https://github.com/unir-idp-tfm/idp-gitops/tree/main/apps/test-december-9-9-52pm
+      title: Manifiestos (GitOps)
+      icon: github
+spec:
+  type: website
+  lifecycle: experimental
+  owner: user:default/moia94
